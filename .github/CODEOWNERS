@@ -1,0 +1,4 @@
+# Code owners for this repository. Managed by Global Platform Operations.
+# Owning teams approve PRs; changes to this file need the file owner's approval.
+*                    @TimeTrade/dept-global-platform-operations
+/.github/CODEOWNERS  @TimeTrade/dept-global-platform-operations
